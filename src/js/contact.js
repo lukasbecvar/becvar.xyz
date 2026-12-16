@@ -1,8 +1,7 @@
 import { $ } from './dom.js';
 import { t } from './i18n.js';
 
-function copyToClipboard(text)
-{
+function copyToClipboard(text) {
     if (navigator.clipboard && window.isSecureContext) {
         return navigator.clipboard.writeText(text);
     }

@@ -263,8 +263,8 @@ export const PROJECTS = [
         status: 'closed',
         lang: 'PHP',
         desc: 'Simple file sharing app.',
-        descCs: 'Jednoduchá aplikace pro sdílení souborů.'
-    }
+        descCs: 'Jednoduchá aplikace pro sdílení souborů.',
+    },
 ];
 
 export const LANG_COLORS = {
@@ -275,5 +275,5 @@ export const LANG_COLORS = {
     'C++': '#f34b7d',
     Shell: '#89e051',
     HTML: '#e34c26',
-    CSS: '#563d7c'
+    CSS: '#563d7c',
 };
