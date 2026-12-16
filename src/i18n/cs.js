@@ -1,9 +1,7 @@
 /**
- * Czech translations.
+ * Czech translations
  *
- * English is the source language and lives directly in `index.html`
- * (elements marked with `data-i18n` / `data-i18n-attr`). Keys missing here
- * fall back to English. Values may contain trusted HTML.
+ * English is the source language and lives directly in `index.html` (elements marked with `data-i18n` / `data-i18n-attr`). Keys missing here fall back to English. Values may contain trusted HTML
  */
 export const CS = {
     'meta.title': 'Lukáš Bečvář · Backend developer',

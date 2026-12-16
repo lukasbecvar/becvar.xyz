@@ -23,22 +23,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v5
-
       - name: Setup Node.js
         uses: actions/setup-node@v5
         with:
           node-version-file: .nvmrc
           cache: npm
-
       - name: Install dependencies
         run: npm ci
-
       - name: Lint
         run: npm run lint
-
       - name: Build
         run: npm run build
-
       - name: Release metadata
         id: meta
         run: |
@@ -46,17 +41,14 @@ jobs:
           TAG="v${VERSION}-build.${GITHUB_RUN_NUMBER}"
           echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
           echo "archive=becvar.xyz-${TAG}.tar.gz" >> "$GITHUB_OUTPUT"
-
       - name: Package build
         run: tar -czf "${{ steps.meta.outputs.archive }}" -C dist .
-
       - name: Upload release archive
         uses: actions/upload-artifact@v4
         with:
           name: release-archive
           path: ${{ steps.meta.outputs.archive }}
           retention-days: 7
-
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:

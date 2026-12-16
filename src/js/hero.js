@@ -35,7 +35,6 @@ function initTyped() {
     const article = $('#typed-article');
     const wrap = typed.parentNode;
     const englishWords = typed.dataset.words.split('|');
-
     let words = typedWords(englishWords);
     let wordIndex = 0;
     let deleting = true;

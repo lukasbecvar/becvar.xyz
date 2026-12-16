@@ -12,11 +12,9 @@ function initScroll() {
         ticking = false;
         const y = window.scrollY;
         const max = document.documentElement.scrollHeight - window.innerHeight;
-
         header.classList.toggle('is-scrolled', y > 20);
         toTop.classList.toggle('is-visible', y > 600);
         progress.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
-
         if (!reduceMotion && heroBg && y < window.innerHeight * 1.2) {
             heroBg.style.transform = `translate3d(0, ${y * 0.35}px, 0) scale(1.08)`;
         }

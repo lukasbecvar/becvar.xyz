@@ -64,6 +64,5 @@ export function initTerminal(projectCount) {
         }
         promptLine();
     };
-
     run();
 }
