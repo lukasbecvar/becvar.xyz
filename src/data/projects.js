@@ -8,6 +8,13 @@ export const GITHUB_USER = 'lukasbecvar';
 export const PROJECTS = [
     // active
     {
+        name: 'sensor-watch',
+        status: 'open',
+        lang: 'C++',
+        desc: 'Native Linux desktop hardware monitor with a lightweight custom dark UI for sensors across the system.',
+        descCs: 'Nativní desktopový monitor hardwaru pro Linux s lehkým vlastním tmavým UI pro senzory v celém systému.',
+    },
+    {
         name: 'cloud-gallery',
         status: 'open',
         lang: 'C++',
